@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837091962477",
+    "project_id": "wounded-heroes-app",
+    "storage_bucket": "wounded-heroes-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837091962477:android:9f6fd314d01cafe175d964",
+        "android_client_info": {
+          "package_name": "com.example.wounded_heroes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJckQfsleQrvo0jW06HbugdF8t-ML-e2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
